@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Carrinho de Compras - Volt Eletrônicos</title>
+    
+    <link rel="stylesheet" href="estilos/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Orbitron:wght@800&family=Poppins:wght@400;600&family=Roboto:wght@400;700&family=Source+Code+Pro&display=swap" rel="stylesheet">
+    
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <header>
+        <nav class="menu">
+            <h1 class="logo">VOLT</h1>
+            <ul>
+                <ul>
+    <li>
+        <a href="index.html">
+            <img src="imagens/casa.png" alt="Ícone Início" class="icone-menu"> Início
+        </a>
+    </li>
+    <li>
+        <a href="produtos.html">
+            <img src="imagens/caixa.png" alt="Ícone Produtos" class="icone-menu"> Produtos
+        </a>
+    </li>
+    <li>
+        <a href="promocoes.html">
+            <img src="imagens/etiqueta-de-preco.png" alt="Ícone Promoções" class="icone-menu"> Promoções
+        </a>
+    </li>
+    <li>
+        <a href="carrinho.html">
+            <img src="imagens/carrinho-de-compras.png" alt="Ícone Carrinho" class="icone-menu"> Carrinho
+        </a>
+    </li>
+    <li>
+        <a href="cadastro.html">
+            <img src="imagens/conta.png" alt="Ícone Cadastre-se" class="icone-menu"> Cadastre-se
+        </a>
+    </li>
+</ul>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="carrinho-compras">
+            <h2 class="titulo-secao">Seu Carrinho de Compras</h2>
+
+            <div class="carrinho-container">
+                <table class="tabela-carrinho">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço</th>
+                            <th>Quantidade</th>
+                            <th>Subtotal</th>
+                            <th>&nbsp;</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="produto-info">
+                                    <img src="imagens/PS5.webp" alt="PlayStation">
+                                    <div>
+                                        <strong>PlayStation 5</strong>
+                                        
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 3.274,00</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>R$ 3.274,00</td>
+                            <td><a href="#" class="remover-item"><i class="fas fa-trash"></i></a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="produto-info">
+                                    <img src="imagens/astro50.webp" alt="Headset Gamer Pro-Sound">
+                                    <div>
+                                        <strong>Astro A50</strong>
+                                        <small>Conexão: USB</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 899,90</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>R$ 899,90</td>
+                            <td><a href="#" class="remover-item"><i class="fas fa-trash"></i></a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="resumo-carrinho">
+                    <h3>Resumo da Compra</h3>
+                    <div class="resumo-linha">
+                        <span>Subtotal:</span>
+                        <span>R$ 4.178,90</span>
+                    </div>
+                    <div class="resumo-linha">
+                        <span>Frete:</span>
+                        <span>Grátis</span>
+                    </div>
+                    <div class="resumo-total">
+                        <span>Total:</span>
+                        <span>R$ 4.174,90</span>
+                    </div>
+                    <button class="btn-destaque">Finalizar Compra</button>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <div class="footer-divisao">
+                <h4>Contato</h4>
+                <p>Email: contato@volt.com</p>
+                <p>Telefone: (61) 99999-8888</p>
+                <p>&copy; 2025 Volt Eletrônicos. Todos os direitos reservados.</p>
+            </div>
+    </footer>
+
+</body>
+</html>

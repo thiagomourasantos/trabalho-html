@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Cadastre-se - Volt Eletrônicos</title>
+    <link rel="icon" type="favicon.png" href="favicon.png">
+    
+    <link rel="stylesheet" href="estilos/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Orbitron:wght@800&family=Poppins:wght@400;600&family=Roboto:wght@400;700&family=Source+Code+Pro&display=swap" rel="stylesheet">
+    
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <header>
+        <nav class="menu">
+            <h1 class="logo">VOLT</h1>
+            <ul>
+                <ul>
+    <li>
+        <a href="index.html">
+            <img src="imagens/casa.png" alt="Ícone Início" class="icone-menu"> Início
+        </a>
+    </li>
+    <li>
+        <a href="produtos.html">
+            <img src="imagens/caixa.png" alt="Ícone Produtos" class="icone-menu"> Produtos
+        </a>
+    </li>
+    <li>
+        <a href="promocoes.html">
+            <img src="imagens/etiqueta-de-preco.png" alt="Ícone Promoções" class="icone-menu"> Promoções
+        </a>
+    </li>
+    <li>
+        <a href="carrinho.html">
+            <img src="imagens/carrinho-de-compras.png" alt="Ícone Carrinho" class="icone-menu"> Carrinho
+        </a>
+    </li>
+    <li>
+        <a href="cadastro.html">
+            <img src="imagens/conta.png" alt="Ícone Cadastre-se" class="icone-menu"> Cadastre-se
+        </a>
+    </li>
+</ul>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cadastro">
+            <h2 class="titulo-secao">Crie sua Conta na Volt</h2>
+            
+            <form action="#" method="post">
+                
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+                    
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" required minlength="8">
+                    
+                    <label for="confirma_senha">Confirmar Senha:</label>
+                    <input type="password" id="confirma_senha" name="confirma_senha" required>
+
+                    <label for="nascimento">Data de Nascimento:</label>
+                    <input type="date" id="nascimento" name="nascimento">
+                    
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX">
+
+                    <label for="cpf">CPF:</label>
+                    <input type="text" id="cpf" name="cpf" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Endereço</legend>
+
+                    <label for="cep">CEP:</label>
+                    <input type="text" id="cep" name="cep" pattern="\d{5}-\d{3}" placeholder="00000-000">
+
+                    <label for="rua">Logradouro (Rua/Avenida):</label>
+                    <input type="text" id="rua" name="rua">
+
+                    <label for="numero">Número:</label>
+                    <input type="text" id="numero" name="numero">
+
+                    <label for="complemento">Complemento:</label>
+                    <input type="text" id="complemento" name="complemento" placeholder="Apto, Bloco, etc.">
+                    
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" id="bairro" name="bairro">
+
+                    <label for="cidade">Cidade:</label>
+                    <input type="text" id="cidade" name="cidade">
+
+                    <label for="estado">Estado:</label>
+<select id="estado" name="estado">
+    <option value="">Selecione...</option>
+    <option value="AC">Acre</option>
+    <option value="AL">Alagoas</option>
+    <option value="AP">Amapá</option>
+    <option value="AM">Amazonas</option>
+    <option value="BA">Bahia</option>
+    <option value="CE">Ceará</option>
+    <option value="DF">Distrito Federal</option>
+    <option value="ES">Espírito Santo</option>
+    <option value="GO">Goiás</option>
+    <option value="MA">Maranhão</option>
+    <option value="MT">Mato Grosso</option>
+    <option value="MS">Mato Grosso do Sul</option>
+    <option value="MG">Minas Gerais</option>
+    <option value="PA">Pará</option>
+    <option value="PB">Paraíba</option>
+    <option value="PR">Paraná</option>
+    <option value="PE">Pernambuco</option>
+    <option value="PI">Piauí</option>
+    <option value="RJ">Rio de Janeiro</option>
+    <option value="RN">Rio Grande do Norte</option>
+    <option value="RS">Rio Grande do Sul</option>
+    <option value="RO">Rondônia</option>
+    <option value="RR">Roraima</option>
+    <option value="SC">Santa Catarina</option>
+    <option value="SP">São Paulo</option>
+    <option value="SE">Sergipe</option>
+    <option value="TO">Tocantins</option>
+</select>
+
+                <fieldset>
+                    <legend>Preferências e Termos</legend>
+
+                    <p>Quais categorias de produtos você tem mais interesse?</p>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="int_notebooks" name="interesse" value="notebooks">
+                        <label for="int_notebooks">Notebooks</label>
+                        
+                        <input type="checkbox" id="int_smartphones" name="interesse" value="smartphones">
+                        <label for="int_smartphones">Smartphones</label>
+
+                        <input type="checkbox" id="int_acessorios" name="interesse" value="acessorios">
+                        <label for="int_acessorios">Acessórios</label>
+                    </div>
+
+                    <p>Deseja receber nossas promoções por e-mail?</p>
+                    <div class="radio-group">
+                        <input type="radio" id="news_sim" name="newsletter" value="sim" checked>
+                        <label for="news_sim">Sim</label>
+
+                        <input type="radio" id="news_nao" name="newsletter" value="nao">
+                        <label for="news_nao">Não</label>
+                    </div>
+
+                    <label for="obs">Observações:</label>
+                    <textarea id="obs" name="obs" rows="4"></textarea>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="termos" name="termos" required>
+                        <label for="termos">Li e concordo com os <a href="#">Termos de Uso</a>.</label>
+                    </div>
+                </fieldset>
+                
+                <button type="submit" class="btn-destaque">Criar Conta</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-divisao">
+                <h4>Contato</h4>
+                <p>Email: contato@volt.com</p>
+                <p>Telefone: (61) 99999-8888</p>
+                <p>&copy; 2025 Volt Eletrônicos. Todos os direitos reservados.</p>
+            </div>
+    </footer>
+
+</body>
+</html>
